@@ -114,10 +114,10 @@ plugins:
       voice-cloning: eleven_run POST /v1/voices/add (clone from samples), POST /v1/voice-changer/{voice_id} (speech to speech), POST /v1/text-to-voice/design
       audio-separation: eleven_run POST /v1/audio-isolation (a voice out of noise), POST /v1/music/stem-separation (stems)
       music: eleven_music; sound effects — eleven_sfx
-    version: 0.5.0
+    version: 0.6.0
     repo: https://github.com/nik-devs/bridex-plugin-elevenlabs
     ref: main
-    commit: d748a2d3e50d66d924d7c784d9a81d37571ecad3
+    commit: 94e0e69ce24b82ecc4d0572c2f6307614a47ed75
     permissions:
       network: true
       llm: false
