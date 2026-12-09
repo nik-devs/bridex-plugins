@@ -45,10 +45,10 @@ plugins:
     kind: integration
     description: Sends heavy jobs like renders to Google Cloud and wakes the agent when they finish.
     agent_notes: Cloud Run Jobs workers routed by op name; the worker calls back and the agent wakes in its session. GCP-resident (metadata auth).
-    version: 0.7.1
+    version: 0.7.2
     repo: https://github.com/nik-devs/bridex-plugin-runners-gate
     ref: main
-    commit: d6e4513e6a294f74ee2aefb80843bb49cf712551
+    commit: a82a58b952902aae6a16148fac259a67be4e7c6d
     permissions:
       network: true
       llm: false
