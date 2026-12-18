@@ -126,10 +126,10 @@ plugins:
     kind: integration
     description: Agents deploy and run services on Railway — projects, databases, deploys, logs, variables, domains.
     agent_notes: The key is RAILWAY_API_TOKEN in Settings → Integrations → Railway — an account or workspace token, not a project token. Agents never see it — every call runs the bundled CLI with it inside the plugin.
-    version: 0.2.0
+    version: 0.2.1
     repo: https://github.com/nik-devs/bridex-plugin-railway
     ref: main
-    commit: 159be88bb328ef667d16f5e7a7cc09084110d5fe
+    commit: 70c7c461b442b24b45ed2f6423a1813a0a447855
     permissions:
       network: true
       llm: false
