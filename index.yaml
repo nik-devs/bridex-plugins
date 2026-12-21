@@ -84,10 +84,10 @@ plugins:
     kind: integration
     description: Agents build and render 3D scenes in Blender, in the cloud.
     agent_notes: The first call on an E2B account builds its sandbox template there — a few minutes, once; later calls start in seconds.
-    version: 0.3.1
+    version: 0.3.2
     repo: https://github.com/nik-devs/bridex-plugin-e2b-blender
     ref: main
-    commit: 7300757b53d9aea3b95d873aa1277e064d6bdab7
+    commit: b71376ae6cee4db228330d85cab63276262a9eca
     permissions:
       network: true
       llm: false
